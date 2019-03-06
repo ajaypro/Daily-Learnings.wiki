@@ -1,4 +1,4 @@
-`import java.util.regex.Matcher;
+`{import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import timber.log.Timber;
@@ -35,4 +35,4 @@ public class LinkingDebugTree extends Timber.DebugTree {
         }
         return tag.substring(tag.lastIndexOf('.') + 1);
     }
-}`
+}}`
